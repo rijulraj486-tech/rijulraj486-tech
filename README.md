@@ -1,76 +1,77 @@
 # Hi, I'm Rijul Raj V 👋
 
-### Software Developer · Full-Stack Web Development · AI/ML
+**Software Developer | Full-Stack Web Development | Applied AI/ML**
 
-M.Sc. Computer Science graduate from Mahatma Gandhi University, Kerala. I enjoy building practical web applications, exploring machine learning, and turning ideas into working software.
+M.Sc. Computer Science graduate from Mahatma Gandhi University, Kerala. I build responsive web applications and explore practical machine learning systems, with experience across modern web development and research-oriented ML projects.
 
-I'm interested in **Software Engineer**, **Full-Stack Developer**, and **AI/ML Engineer** opportunities.
+I'm open to **Software Engineering**, **Full-Stack Development**, and **AI/ML Engineering** opportunities.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://personal-portfolio-three-lime-59.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github)](https://github.com/rijulraj486-tech)
 
 ---
 
-## About me
+## Two areas I work across
 
-- 🎓 M.Sc. Computer Science graduate — Mahatma Gandhi University
-- 💻 Interested in frontend engineering, full-stack development, and software engineering
-- 🤖 Exploring machine learning, deep learning, and state-space models
-- 🔬 Research experience involving Mamba-based sensor fusion, vehicle localization, and radar tracking
-- 🌐 Worked on WordPress-based academic website development and dynamic content modules
-- 🚀 I enjoy learning by building, testing, documenting, and improving projects
+### Software engineering
 
-## Tech stack
+- Building responsive web applications with React, Next.js, and TypeScript
+- Structuring frontend applications with reusable components and clear service boundaries
+- Managing application state and server data with Redux Toolkit and TanStack Query
+- Integrating REST APIs and developing WordPress-based academic website features
 
-**Languages**  
-Python · JavaScript · TypeScript · PHP
+### AI & machine learning
 
-**Frontend**  
-React · Next.js · HTML5 · CSS3
+- Working with Python and PyTorch for machine learning experiments
+- Exploring deep learning and state-space sequence models, including Mamba
+- Research experience in causal sensor fusion for vehicle localization and radar tracking
+- Interested in robust, practical AI systems and reproducible experimentation
 
-**State management & data fetching**  
-Redux Toolkit · React-Redux · TanStack Query
+## Technical toolkit
 
-**Backend & platforms**  
-Node.js · REST APIs · WordPress
+| Area | Technologies |
+| --- | --- |
+| Languages | Python, TypeScript, JavaScript, PHP |
+| Frontend | React, Next.js, HTML5, CSS3 |
+| State & data | Redux Toolkit, React-Redux, TanStack Query |
+| Backend & APIs | Node.js, REST APIs, WordPress |
+| AI / ML | PyTorch, machine learning, deep learning, Mamba / SSM |
+| Tools | Git, GitHub, VS Code, Linux |
 
-**AI / Machine Learning**  
-PyTorch · Machine Learning · Deep Learning · Mamba / State-Space Models
-
-**Tools**  
-Git · GitHub · VS Code · Linux
-
-## Selected work
+## Selected projects
 
 ### Personal Developer Portfolio
-A responsive portfolio built with Next.js, React, and TypeScript. It showcases projects, experience, skills, and contact information, with Redux Toolkit and TanStack Query used in the application.
 
-- [Live portfolio](https://personal-portfolio-three-lime-59.vercel.app/)
-- [Source code](https://github.com/rijulraj486-tech/personal_portfolio)
+A responsive portfolio built with Next.js, React, and TypeScript. It demonstrates reusable UI architecture, state management, API integration, project presentation, and a contact API.
+
+- **[Live portfolio](https://personal-portfolio-three-lime-59.vercel.app/)**
+- **[Source code](https://github.com/rijulraj486-tech/personal_portfolio)**
 
 ### CMSF-Net — Causal Mamba Sensor Fusion
+
 Research work focused on causal Mamba-based sensor fusion for robust vehicle localization using navigation sensor data.
 
 ### Mamba-based Radar Tracking
+
 Research implementation exploring state-space sequence modelling for radar tracking, with a focus on causal processing and multi-target tracking.
 
 ### Academic Website Development
+
 WordPress development involving custom content types, dynamic academic content, publication management, and BibTeX-related workflows.
 
-> Research and institutional work is described here at a high level. Source code and materials are shared only where publication is authorized.
+> Research and institutional work is described at a high level. Source code and materials are shared only where publication is authorized.
 
-## What I'm focusing on
+## Current focus
 
-- Building maintainable, responsive web applications
-- Improving software engineering and problem-solving skills
-- Exploring practical machine learning and AI systems
-- Writing clear documentation and collaborating through Git and GitHub
+- Strengthening software engineering fundamentals and building maintainable applications
+- Improving testing, CI, documentation, and development workflows
+- Exploring applied machine learning and sequence modelling
+- Solving programming problems and learning through hands-on projects
 
 ## Connect
 
 - **Portfolio:** [personal-portfolio-three-lime-59.vercel.app](https://personal-portfolio-three-lime-59.vercel.app/)
 - **GitHub:** [@rijulraj486-tech](https://github.com/rijulraj486-tech)
-- **LinkedIn:** Add your LinkedIn profile URL to your GitHub social links
 
 ---
 
