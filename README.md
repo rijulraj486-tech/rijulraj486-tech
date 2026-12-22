@@ -1,78 +1,34 @@
-# Hi, I'm Rijul Raj V 👋
+# Rijul Raj V
 
-**Software Developer | Full-Stack Web Development | Applied AI/ML**
+**Software Developer | Full-Stack Development | Applied AI/ML**
 
-M.Sc. Computer Science graduate from Mahatma Gandhi University, Kerala. I build responsive web applications and explore practical machine learning systems, with experience across modern web development and research-oriented ML projects.
+I build web apps for universities, multilingual document tools and vehicle tracking models. I hold an M.Sc. in Computer Science and am open to software developer roles.
 
-I'm open to **Software Engineering**, **Full-Stack Development**, and **AI/ML Engineering** opportunities.
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://personal-portfolio-three-lime-59.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github)](https://github.com/rijulraj486-tech)
-
----
-
-## Two areas I work across
-
-### Software engineering
-
-- Building responsive web applications with React, Next.js, and TypeScript
-- Structuring frontend applications with reusable components and clear service boundaries
-- Managing application state and server data with Redux Toolkit and TanStack Query
-- Integrating REST APIs and developing WordPress-based academic website features
-
-### AI & machine learning
-
-- Working with Python and PyTorch for machine learning experiments
-- Exploring deep learning and state-space sequence models, including Mamba
-- Research experience in causal sensor fusion for vehicle localization and radar tracking
-- Interested in robust, practical AI systems and reproducible experimentation
-
-## Technical toolkit
-
-| Area | Technologies |
-| --- | --- |
-| Languages | Python, TypeScript, JavaScript, PHP |
-| Frontend | React, Next.js, HTML5, CSS3 |
-| State & data | Redux Toolkit, React-Redux, TanStack Query |
-| Backend & APIs | Node.js, REST APIs, WordPress |
-| AI / ML | PyTorch, machine learning, deep learning, Mamba / SSM |
-| Tools | Git, GitHub, VS Code, Linux |
+[Portfolio](https://personal-portfolio-three-lime-59.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/rijul-raj/)
 
 ## Selected projects
 
-### Personal Developer Portfolio
+### [Campus IT Helpdesk](https://github.com/rijulraj486-tech/campus-it-helpdesk)
 
-A responsive portfolio built with Next.js, React, and TypeScript. It demonstrates reusable UI architecture, state management, API integration, project presentation, and a contact API.
+**Angular · Laravel REST API · PostgreSQL**
 
-- **[Live portfolio](https://personal-portfolio-three-lime-59.vercel.app/)**
-- **[Source code](https://github.com/rijulraj486-tech/personal_portfolio)**
+When a projector fails, a coordinator can reserve a spare while the repair ticket stays open. I used PostgreSQL constraints to prevent overlapping bookings for rooms and equipment.
 
-### CMSF-Net — Causal Mamba Sensor Fusion
+I tested the planner on 20 synthetic scenarios. It found a workable option in **all 11 cases** where one existed. A relocation-only approach found one in **3 of those 11**.
 
-Research work focused on causal Mamba-based sensor fusion for robust vehicle localization using navigation sensor data.
+[View screenshots](https://github.com/rijulraj486-tech/campus-it-helpdesk#interface-walkthrough-evidence) · [Compare results](https://github.com/rijulraj486-tech/campus-it-helpdesk#tests-build-and-synthetic-evaluation) · [Explore the code](https://github.com/rijulraj486-tech/campus-it-helpdesk#code-walkthrough)
 
-### Mamba-based Radar Tracking
+### [Multilingual Document Assistant](https://github.com/rijulraj486-tech/multilingual-document-assistant)
 
-Research implementation exploring state-space sequence modelling for radar tracking, with a focus on causal processing and multi-target tracking.
+**Python · FastAPI · Tesseract OCR · Qwen via Ollama**
 
-### Academic Website Development
+I built a local reader for English, Malayalam and Hindi. Ask when a fee is due in a Malayalam notice and you can check the English answer against the original line. If the model is unavailable, the reader still shows matching passages.
 
-WordPress development involving custom content types, dynamic academic content, publication management, and BibTeX-related workflows.
+[Reader evaluation](https://github.com/rijulraj486-tech/multilingual-document-assistant/blob/main/evaluation/READER_EVAL.md) · [OCR checks for amounts](https://github.com/rijulraj486-tech/multilingual-document-assistant/blob/main/evaluation/OCR_AMOUNT_EVAL.md)
 
-> Research and institutional work is described at a high level. Source code and materials are shared only where publication is authorized.
+## Experience and research
 
-## Current focus
+- **Mahatma Gandhi University** · I worked on the [University Library portal](https://personal-portfolio-three-lime-59.vercel.app/projects/university-library) in a two-person DSACS team. Our PHP and MySQL app supports eight membership categories and CSV exchange with Koha.
+- **NIT Calicut** · I built [CMSF-Net](https://personal-portfolio-three-lime-59.vercel.app/projects/cmsf-net) in PyTorch to estimate vehicle position from GPS, IMU and wheel data. I'm the first author of the paper presented at SDF 2026.
 
-- Strengthening software engineering fundamentals and building maintainable applications
-- Improving testing, CI, documentation, and development workflows
-- Exploring applied machine learning and sequence modelling
-- Solving programming problems and learning through hands-on projects
-
-## Connect
-
-- **Portfolio:** [personal-portfolio-three-lime-59.vercel.app](https://personal-portfolio-three-lime-59.vercel.app/)
-- **GitHub:** [@rijulraj486-tech](https://github.com/rijulraj486-tech)
-
----
-
-*Always learning. Always building.*
+**More code** · [Next.js portfolio](https://github.com/rijulraj486-tech/personal_portfolio) · [Radar tracking](https://github.com/rijulraj486-tech/residual-mamba-radar-tracking) · [Experiment Auditor](https://github.com/rijulraj486-tech/experiment-auditor#reproducible-measured-data-example)
